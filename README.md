@@ -22,18 +22,18 @@
 
 | Документ | Файл |
 |---|---|
-| Технико-экономическое обоснование (ЛР №1) | [docs/user/01_TEO.pdf](docs/user/01_TEO.pdf) |
-| Техническое задание (ЛР №2), версия 2 | [docs/user/02_TZ.pdf](docs/user/02_TZ.pdf) |
-| Техническое задание, версия 1 (архив) | [docs/user/02_TZ_v1.pdf](docs/user/02_TZ_v1.pdf) |
-| UML-диаграммы и прототип UI (ЛР №3) | [docs/user/03_UML_LR3.pdf](docs/user/03_UML_LR3.pdf) |
-| Архитектура, API и модель данных (ЛР №4) | [docs/user/04_Architecture_API_LR4.pdf](docs/user/04_Architecture_API_LR4.pdf) |
+| Технико-экономическое обоснование (ЛР №1) | [docs/user/01_TEO.pdf](docs/01_TEO.pdf) |
+| Техническое задание (ЛР №2), версия 2 | [docs/user/02_TZ.pdf](docs/02_TZ.pdf) |
+| Техническое задание, версия 1 (архив) | [docs/user/02_TZ_v1.pdf](docs/02_TZ_v1.pdf) |
+| UML-диаграммы и прототип UI (ЛР №3) | [docs/user/03_UML_LR3.pdf](docs/03_UML_LR3.pdf) |
+| Архитектура, API и модель данных (ЛР №4) | [docs/user/04_Architecture_API_LR4.pdf](docs/04_Architecture_API_LR4.pdf) |
 | UML-диаграммы итерации 2 | [03_UML_v2.pdf](03_UML_v2.pdf) |
 | Спецификация API v1.1 (итерация 2) | [04_API_v1.1.pdf](04_API_v1.1.pdf) |
 | Руководство пользователя | [user_guide.pdf](user_guide.pdf) |
 | Руководство администратора | [admin_guide.pdf](admin_guide.pdf) |
 | Замечания заказчика, итерация 2 | [docs/feedback/iteration_2_feedback.md](docs/feedback/iteration_2_feedback.md) |
-| Журнал изменений ТЗ | [docs/user/tz_changelog.md](docs/user/tz_changelog.md) |
-| Архитектурные изменения, итерация 2 | [docs/user/architecture_changes.md](docs/user/architecture_changes.md) |
+| Журнал изменений ТЗ | [docs/user/tz_changelog.md](docs/tz_changelog.md) |
+| Архитектурные изменения, итерация 2 | [docs/user/architecture_changes.md](docs/architecture_changes.md) |
 
 Исходники UML-диаграмм итерации 2 (PlantUML / Mermaid) — в [docs/diagrams/](docs/diagrams/).
 
