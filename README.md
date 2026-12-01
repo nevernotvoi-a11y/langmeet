@@ -66,4 +66,9 @@
 
 - Желябин Николай Дмитриевич — руководитель проекта, backend
 - Карней Александр Игоревич — frontend / mobile
-- Преподаватель: Ломако Алексей Андреевич
+
+| Диаграммы итерации 2 (Use Case, Activity, Sequence) | [docs/diagrams/](docs/diagrams/) |
+| Спецификация API v1.1 | [docs/api/api_v1.1_changes.md](docs/api/api_v1.1_changes.md) |
+| Изменения архитектуры | [docs/architecture_changes.md](docs/architecture_changes.md) |
+| Журнал изменений ТЗ | [docs/tz_changelog.md](docs/tz_changelog.md) |
+| Замечания заказчика (итерация 2) | [docs/feedback/iteration_2_feedback.md](docs/feedback/iteration_2_feedback.md) |
